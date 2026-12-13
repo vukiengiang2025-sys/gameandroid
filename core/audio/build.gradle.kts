@@ -1,10 +1,11 @@
 plugins {
   alias(libs.plugins.android.library)
+  alias(libs.plugins.kotlin.android)
 }
 
 android {
   namespace = "com.example.core.audio"
-  compileSdk { version = release(36) { minorApiLevel = 1 } }
+  compileSdk = 34
 
   defaultConfig {
     minSdk = 26
