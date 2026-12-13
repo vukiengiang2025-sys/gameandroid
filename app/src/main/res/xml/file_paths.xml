@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="particlelab_movies"
+        path="Movies/ParticleLab/" />
+    <files-path
+        name="particlelab_internal_movies"
+        path="ParticleLab/" />
+</paths>

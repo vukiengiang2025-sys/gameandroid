@@ -1,0 +1,6 @@
+{
+  "name": "ParticleLab",
+  "description": "High-performance OpenGL ES 3.0 and SoA particle physics simulation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

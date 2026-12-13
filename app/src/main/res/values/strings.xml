@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">ParticleLab</string>
+    <string name="hud_title">Physics &amp; VFX</string>
+    <string name="hud_count_10k">10.000</string>
+    <string name="hud_count_30k">30.000</string>
+    <string name="hud_count_50k">50.000</string>
+    <string name="hud_mode_static">Static</string>
+    <string name="hud_mode_dynamic">Dynamic</string>
+    <string name="hud_mode_collision">Collision</string>
+    <string name="hud_quality_low">LOW</string>
+    <string name="hud_quality_medium">MED</string>
+    <string name="hud_quality_high">HIGH</string>
+    <string name="hud_palette_neon">Neon</string>
+    <string name="hud_palette_solar">Solar</string>
+    <string name="hud_palette_pastel">Pastel</string>
+    <string name="hud_palette_heat">Heat</string>
+    <string name="hud_label_fps">FPS</string>
+    <string name="hud_label_cpu_submit">CPU Submit</string>
+    <string name="hud_label_gpu_frame">GPU Frame</string>
+    <string name="hud_label_percentiles">P50 / P95 / P99 (ms)</string>
+    <string name="hud_label_samples">Samples</string>
+    <string name="hud_label_physics_step">Physics</string>
+    <string name="hud_label_max_overlap">Overlap</string>
+    <string name="hud_label_boundary_pen">Breach</string>
+    <string name="hud_value_na">N/A</string>
+    <string name="hud_slowdown_badge">Slowdown</string>
+    <string name="hud_fbo_fallback_badge">FBO Fallback</string>
+    <string name="hud_cd_particle_count">Select %1$s particles</string>
+    <string name="hud_cd_simulation_mode">Switch to %1$s mode</string>
+    <string name="hud_cd_quality">Select %1$s render quality</string>
+    <string name="hud_cd_palette">Cycle color palette, current %1$s</string>
+    <string name="hud_exp_benchmark">Bench</string>
+    <string name="hud_exp_iris">Iris</string>
+    <string name="hud_exp_sweeping">Sweep</string>
+    <string name="hud_exp_hydraulic">Press</string>
+    <string name="hud_exp_sandbox">Sand</string>
+    <string name="hud_reset_mode">Reset Mode</string>
+    <string name="hud_label_particles">Particles</string>
+    <string name="hud_cd_experience">Select %1$s mode</string>
+    <string name="hud_cd_reset_mode">Reset active gameplay mode</string>
+
+    <!-- Phase 5: ASMR Audio, Sandbox & Replay -->
+    <string name="hud_asmr_on">ASMR On</string>
+    <string name="hud_asmr_off">ASMR Off</string>
+    <string name="hud_cd_asmr_toggle">Toggle procedural ASMR audio</string>
+    <string name="hud_label_volume">Vol</string>
+    <string name="hud_tool_spawn">Spawn</string>
+    <string name="hud_tool_wall">Wall</string>
+    <string name="hud_tool_black_hole">Hole</string>
+    <string name="hud_tool_repulsor">Repel</string>
+    <string name="hud_tool_portal">Portal</string>
+    <string name="hud_cd_sandbox_tool">Select %1$s sandbox tool</string>
+    <string name="hud_undo_wall">Undo</string>
+    <string name="hud_clear_walls">Clear Wall</string>
+    <string name="hud_clear_fields">Clear FX</string>
+    <string name="hud_label_gravity">Gravity: %1$.1f</string>
+    <string name="hud_label_bounce">Bounce: %1$.2f</string>
+    <string name="hud_label_portal_mult">Clone %1$dx</string>
+    <string name="hud_replay_play">Play</string>
+    <string name="hud_replay_pause">Pause</string>
+    <string name="hud_cd_replay_play_pause">Toggle replay playback pause</string>
+    <string name="hud_cd_replay_speed">Cycle replay playback speed</string>
+    <string name="hud_label_timeline">Timeline %1$d/%2$d (%3$.1fs)</string>
+
+    <!-- Phase 6: Offscreen MP4 Recorder, Adaptive Quality Guard & Long-Run Stress Telemetry -->
+    <string name="hud_auto_quality">Auto</string>
+    <string name="hud_cd_auto_quality">Toggle adaptive quality guard</string>
+    <string name="hud_record_mp4">Rec MP4</string>
+    <string name="hud_recording_timer">REC %1$s</string>
+    <string name="hud_cd_record_mp4">Start or stop clean MP4 video recording</string>
+    <string name="hud_res_720p">720p</string>
+    <string name="hud_res_1080p">1080p</string>
+    <string name="hud_cd_res_preset">Switch MP4 recording resolution, current %1$s</string>
+    <string name="hud_hide_ui">Hide UI</string>
+    <string name="hud_show_ui">Show UI</string>
+    <string name="hud_cd_toggle_hud">Hide or show HUD overlay</string>
+    <string name="hud_label_heap_mb">Heap</string>
+    <string name="hud_label_uptime">Uptime</string>
+    <string name="hud_export_saved">Saved %1$s (%2$s, %3$d frames)</string>
+    <string name="hud_export_share">Share</string>
+    <string name="hud_export_open">Open</string>
+    <string name="hud_export_dismiss">Close</string>
+    <string name="hud_share_video_chooser">Share ParticleLab MP4</string>
+
+    <!-- Phase 7: Glassmorphic UI, Settings Drawer & Touch Hint -->
+    <string name="hud_settings">Settings</string>
+    <string name="hud_cd_settings">Toggle technical settings drawer</string>
+    <string name="hud_sandbox_hint">Tap or drag to sculpt particles</string>
+    <string name="hud_label_fps_short">FPS</string>
+    <string name="hud_label_particles_short">Pts</string>
+    <string name="hud_label_uptime_short">Up</string>
+    <string name="hud_record_short">REC</string>
+
+    <!-- Phase 8A & 8B: Puzzle Campaign, Elemental Alchemy, Destruction Lab & Daily Challenge -->
+    <string name="hud_exp_puzzle">Puzzle</string>
+    <string name="hud_exp_destruction">Blast</string>
+    <string name="hud_exp_daily">Daily</string>
+
+    <string name="puzzle_level_badge">Lv %1$d/15</string>
+    <string name="puzzle_ink_label">Ink %1$.0f / %2$.0f</string>
+    <string name="puzzle_collected_label">Goal %1$d / %2$d (%3$d%%)</string>
+    <string name="puzzle_hold_label">Hold %1$.1fs</string>
+    <string name="puzzle_btn_hint">Hint (Ad)</string>
+    <string name="puzzle_btn_hint_active">Hint On</string>
+    <string name="puzzle_btn_clear_ink">Clear Ink</string>
+    <string name="puzzle_btn_retry">Retry</string>
+    <string name="puzzle_btn_levels">Levels</string>
+    <string name="puzzle_complete_title">Level %1$d Complete!</string>
+    <string name="puzzle_complete_stars">Earned %1$d / 3 Stars</string>
+    <string name="puzzle_complete_ink">Remaining Ink: %1$d%%</string>
+    <string name="puzzle_btn_next_level">Next Level</string>
+    <string name="puzzle_btn_replay">Replay</string>
+    <string name="puzzle_levels_title">Campaign Levels (1–15)</string>
+    <string name="puzzle_cd_level_select">Open Campaign level selector</string>
+    <string name="puzzle_cd_hint">Show puzzle hint</string>
+
+    <string name="elem_classic">Classic</string>
+    <string name="elem_water">Water</string>
+    <string name="elem_fire">Fire</string>
+    <string name="elem_acid">Acid</string>
+    <string name="elem_ice">Ice</string>
+    <string name="elem_pro_tag">PRO</string>
+    <string name="elem_cd_select">Select %1$s element</string>
+
+    <string name="ad_modal_unlock_title">Unlock Acid &amp; Ice Elements</string>
+    <string name="ad_modal_unlock_body">Watch a short simulated rewarded preview to unlock Acid &amp; Ice for this session.</string>
+    <string name="ad_modal_hint_title">Unlock Level Hint</string>
+    <string name="ad_modal_hint_body">Watch a short simulated rewarded preview to reveal the dashed solution guide for this level.</string>
+    <string name="ad_modal_watch">Watch Preview</string>
+    <string name="ad_modal_watching">Unlocking in %1$ds…</string>
+    <string name="ad_modal_cancel">Cancel</string>
+
+    <string name="destruct_title">Destruction %1$.0f%%</string>
+    <string name="destruct_rebuild">Rebuild</string>
+    <string name="destruct_struct_pyramid">Pyramid</string>
+    <string name="destruct_struct_tower">Tower</string>
+    <string name="destruct_struct_diamond">Diamond</string>
+    <string name="destruct_struct_bridge">Bridge</string>
+    <string name="destruct_weapon_pulse">Pulse</string>
+    <string name="destruct_weapon_bhole">B.Hole</string>
+    <string name="destruct_weapon_laser">Laser</string>
+    <string name="destruct_weapon_meteor">Meteor</string>
+
+    <string name="daily_title">Daily #%1$d</string>
+    <string name="daily_countdown_prefix">Next: %1$s</string>
+    <string name="daily_timer_label">Time %1$.1fs</string>
+    <string name="daily_stroke_ready">1 Stroke Ready</string>
+    <string name="daily_stroke_used">Stroke Used</string>
+    <string name="daily_score_label">Score %1$d  •  Best %2$d</string>
+    <string name="daily_new_record">NEW RECORD!</string>
+    <string name="daily_finished_title">Daily Challenge Complete</string>
+    <string name="daily_retry">Try Again</string>
+</resources>
